@@ -1,8 +1,6 @@
-<img src="https://cdn.jsdelivr.net/gh/bigbeartechworld/big-bear-casaos/images/logo.png" width="300" alt="Big Bear CasaOS App Store">
+## DevSolution CasaOS App Store
 
-## Big Bear CasaOS App Store
-
-This repository contains the BigBearCasaOS App Store, which comes pre-installed alongside IceWhale's own app store on their hardware and software platforms, including CasaOS and ZimaOS. As an independent company, BigBearTechWorld has established an official partnership with IceWhale to provide this app store as a default option on IceWhale products. The app store is fully maintained by BigBearTechWorld and the BigBearCommunity as a separate entity from IceWhale while maintaining a collaborative partnership.
+This repository contains the DevSolution App Store, which comes pre-installed alongside IceWhale's own app store on their hardware and software platforms, including CasaOS and ZimaOS. As an independent company, BigBearTechWorld has established an official partnership with IceWhale to provide this app store as a default option on IceWhale products. The app store is fully maintained by DevSolution and the BigBearCommunity as a separate entity from IceWhale while maintaining a collaborative partnership.
 
 ## App Store Sponsorship Opportunities
 
@@ -28,7 +26,7 @@ We offer app developers and companies the opportunity to gain visibility through
 - Regular maintenance and priority updates
 - Monthly mention in BigBearCommunity updates
 
-For sponsorship please go to my ko-fi and join the membership level. https://ko-fi.com/bigbeartechworld
+For sponsorship please go to my ko-fi and join the membership level. https://ko-fi.com/DevSolution
 
 ## Recommended Apps List
 
@@ -48,14 +46,10 @@ Our curated selection of recommended applications for CasaOS users:
 
 ## Need Help or have an issue?
 
-Please post in the [BigBearCommunity](https://community.bigbeartechworld.com/c/big-bear-casas/10) with your issue. Try to be detailed in your issue.
-
-If you have a feature request please post in the [BigBearCommunity](https://community.bigbeartechworld.com/c/big-bear-casaos/bigbearcasaos-suggestions/40).
-
 ## App Store URL
 
 ```text
-https://icewhale.bigbeartechworld.com/big-bear-casaos.zip
+Some text
 ```
 
 ## App Store Suggestions
