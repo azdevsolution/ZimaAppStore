@@ -8,10 +8,6 @@ This repository contains the DevSolution App Store, which comes pre-installed al
 Some text
 ```
 
-## App Store Suggestions
-
-If you have a suggestion for an app, please post in the [BigBearCommunity](https://community.bigbeartechworld.com) server.
-
 ## Apps
 
 | Application | Docker Image | Version | YouTube Video | Docs |
@@ -206,15 +202,6 @@ If you have a suggestion for an app, please post in the [BigBearCommunity](https
 | zigbee2mqtt | koenkk/zigbee2mqtt | 2.2.1 |  |  |
 | zipline | ghcr.io/diced/zipline | 4.0.2 |  |  |
 | zotero | linuxserver/zotero | 7.0.20240809 |  |  |
-
-
-## UI How to
-
-[![Video](https://img.youtube.com/vi/nF5rcslDOZc/0.jpg)](https://youtu.be/nF5rcslDOZc)
-
-[![Video](https://img.youtube.com/vi/iN-Zh9ul578/0.jpg)](https://youtu.be/iN-Zh9ul578)
-
-> **NOTE: Custom Appstore is only supported on CasaOS version [0.4.4](https://blog.casaos.io/blog/32.html) and above**
 
 ## Contributions
 
