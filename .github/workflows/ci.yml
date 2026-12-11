@@ -1,4 +1,4 @@
-name: BigBear CI
+name: ZimaAppStore CI
 on:
   pull_request:
   push:
